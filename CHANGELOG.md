@@ -1,5 +1,8 @@
 # Talented
 
+## 1.0.6
+- Support Interface 12.1.7 (120107).
+
 ## 1.0.5
 - Support Interface 12.1.0 (120100) and 12.1.5 (120105).
 
